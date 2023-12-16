@@ -9,7 +9,7 @@ Welcome to the MyCareerBuild---Blog.github.io wiki!
 In today's fast-paced world, many individuals are finding themselves transitioning to remote work [jobs](https://mycareerbuild.com/MyJobs) for fresher environments. While this shift can bring about numerous benefits, it also presents unique challenges, particularly when it comes to staying motivated and productive.
 
 
-Embracing Flexibility
+**Embracing Flexibility**
 
 One of the key advantages of remote work is the flexibility it offers. However, this same flexibility can sometimes lead to a lack of structure, making it crucial for individuals to establish a routine that aligns with their peak productivity hours.
 
